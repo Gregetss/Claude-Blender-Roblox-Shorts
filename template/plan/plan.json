@@ -1,0 +1,58 @@
+{
+ "title": "Template: the planet store",
+ "fps": 30,
+ "duration": 4.5,
+ "frames": 135,
+ "last_word_end": null,
+ "shots": [
+  {
+   "id": "S01",
+   "t": 0.0,
+   "set": "store",
+   "word": "",
+   "note": "the kid and the dad walk down the aisle toward us, planets glowing on the shelves",
+   "end": 1.5,
+   "f0": 0,
+   "f1": 44
+  },
+  {
+   "id": "S02",
+   "t": 1.5,
+   "set": "store",
+   "word": "",
+   "note": "close-up: the kid sees something, curious, then lights up",
+   "end": 3.0,
+   "f0": 45,
+   "f1": 89
+  },
+  {
+   "id": "S03",
+   "t": 3.0,
+   "set": "store",
+   "word": "",
+   "note": "close-up: the dad's shock, antennae straight up",
+   "end": 4.5,
+   "f0": 90,
+   "f1": 134
+  }
+ ],
+ "words": [],
+ "chunks": [
+  {
+   "text": "in this store,",
+   "a": 0.0,
+   "b": 1.5
+  },
+  {
+   "text": "planets",
+   "a": 1.5,
+   "b": 3.0
+  },
+  {
+   "text": "talk back",
+   "a": 3.0,
+   "b": 4.5
+  }
+ ],
+ "tags": []
+}

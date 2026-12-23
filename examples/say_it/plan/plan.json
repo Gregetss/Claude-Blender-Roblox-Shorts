@@ -1,0 +1,313 @@
+{
+ "title": "Say It \u2728",
+ "fps": 30,
+ "duration": 22.0,
+ "frames": 660,
+ "last_word_end": null,
+ "shots": [
+  {
+   "id": "S01",
+   "t": 0.0,
+   "set": "street",
+   "word": "",
+   "note": "golden hour: the hero on the lawn, arms open, glowing blocks pour down out of the sky around him",
+   "end": 1.6,
+   "f0": 0,
+   "f1": 47
+  },
+  {
+   "id": "S02",
+   "t": 1.6,
+   "set": "street",
+   "word": "",
+   "note": "close-up: his face lit by the blocks' glow, saying the word",
+   "end": 2.5,
+   "f0": 48,
+   "f1": 74
+  },
+  {
+   "id": "S03",
+   "t": 2.5,
+   "set": "street",
+   "word": "",
+   "note": "low and wide: a house rises out of the lawn behind him, dust in the backlight",
+   "end": 3.6,
+   "f0": 75,
+   "f1": 107
+  },
+  {
+   "id": "S04",
+   "t": 3.6,
+   "set": "street",
+   "word": "",
+   "note": "close-up: his friend, arms crossed, unimpressed",
+   "end": 4.6,
+   "f0": 108,
+   "f1": 137
+  },
+  {
+   "id": "S05",
+   "t": 4.6,
+   "set": "street",
+   "word": "",
+   "note": "medium: he turns to the street with a sly grin",
+   "end": 5.3,
+   "f0": 138,
+   "f1": 158
+  },
+  {
+   "id": "S06",
+   "t": 5.3,
+   "set": "street",
+   "word": "",
+   "note": "from the kerb: blocks snap into a car, it launches past the lens",
+   "end": 6.6,
+   "f0": 159,
+   "f1": 197
+  },
+  {
+   "id": "S07",
+   "t": 6.6,
+   "set": "street",
+   "word": "",
+   "note": "close-up: her eyes go wide, hair blown by the passing car",
+   "end": 7.4,
+   "f0": 198,
+   "f1": 221
+  },
+  {
+   "id": "S08",
+   "t": 7.4,
+   "set": "street",
+   "word": "",
+   "note": "close-up: he leans in, both arms wide: the big one",
+   "end": 8.2,
+   "f0": 222,
+   "f1": 245
+  },
+  {
+   "id": "S09",
+   "t": 8.2,
+   "set": "street",
+   "word": "",
+   "note": "from the grass up: a river of blocks builds a rocket on the lawn, the sun behind it",
+   "end": 9.4,
+   "f0": 246,
+   "f1": 281
+  },
+  {
+   "id": "S10",
+   "t": 9.4,
+   "set": "street",
+   "word": "",
+   "note": "close-up: her face breaks into a grin",
+   "end": 10.3,
+   "f0": 282,
+   "f1": 308
+  },
+  {
+   "id": "S11",
+   "t": 10.3,
+   "set": "street",
+   "word": "",
+   "note": "both of them inside the glass dome, looking up",
+   "end": 10.9,
+   "f0": 309,
+   "f1": 326
+  },
+  {
+   "id": "S12",
+   "t": 10.9,
+   "set": "street",
+   "word": "",
+   "note": "the nozzle: sparks, then fire",
+   "end": 11.4,
+   "f0": 327,
+   "f1": 341
+  },
+  {
+   "id": "S13",
+   "t": 11.4,
+   "set": "street",
+   "word": "",
+   "note": "close-up: he grips the rim of the dome, shaking",
+   "end": 12.0,
+   "f0": 342,
+   "f1": 359
+  },
+  {
+   "id": "S14",
+   "t": 12.0,
+   "set": "street",
+   "word": "",
+   "note": "wide: liftoff, a column of smoke, the rocket climbs past the sun",
+   "end": 13.4,
+   "f0": 360,
+   "f1": 401
+  },
+  {
+   "id": "S15",
+   "t": 13.4,
+   "set": "space",
+   "word": "",
+   "note": "deep space: the rocket drifts over the curve of the Earth",
+   "end": 14.8,
+   "f0": 402,
+   "f1": 443
+  },
+  {
+   "id": "S16",
+   "t": 14.8,
+   "set": "space",
+   "word": "",
+   "note": "close-up through the glass: her face in blue Earth light, quiet",
+   "end": 16.0,
+   "f0": 444,
+   "f1": 479
+  },
+  {
+   "id": "S17",
+   "t": 16.0,
+   "set": "space",
+   "word": "",
+   "note": "close-up: she turns to him",
+   "end": 17.2,
+   "f0": 480,
+   "f1": 515
+  },
+  {
+   "id": "S18",
+   "t": 17.2,
+   "set": "space",
+   "word": "",
+   "note": "the sun comes up over the edge of the Earth",
+   "end": 18.6,
+   "f0": 516,
+   "f1": 557
+  },
+  {
+   "id": "S19",
+   "t": 18.6,
+   "set": "space",
+   "word": "",
+   "note": "close-up: he opens his mouth to speak, and nothing comes",
+   "end": 19.8,
+   "f0": 558,
+   "f1": 593
+  },
+  {
+   "id": "S20",
+   "t": 19.8,
+   "set": "space",
+   "word": "",
+   "note": "wide: two small figures in the dome against the Earth",
+   "end": 22.0,
+   "f0": 594,
+   "f1": 659
+  }
+ ],
+ "words": [],
+ "chunks": [
+  {
+   "text": "in this world,",
+   "a": 0.0,
+   "b": 0.7
+  },
+  {
+   "text": "whatever you describe",
+   "a": 0.7,
+   "b": 1.55
+  },
+  {
+   "text": "gets built.",
+   "a": 1.6,
+   "b": 2.4
+  },
+  {
+   "text": "I said",
+   "a": 2.5,
+   "b": 2.9
+  },
+  {
+   "text": "'a house.'",
+   "a": 2.9,
+   "b": 3.5
+  },
+  {
+   "text": "she said",
+   "a": 3.6,
+   "b": 4.0
+  },
+  {
+   "text": "'boring.'",
+   "a": 4.0,
+   "b": 4.5
+  },
+  {
+   "text": "so\u2026",
+   "a": 4.6,
+   "b": 5.2
+  },
+  {
+   "text": "a car.",
+   "a": 5.3,
+   "b": 5.9
+  },
+  {
+   "text": "a fast one.",
+   "a": 5.9,
+   "b": 6.5
+  },
+  {
+   "text": "then I said\u2026",
+   "a": 7.4,
+   "b": 8.1
+  },
+  {
+   "text": "'a rocket.'",
+   "a": 8.2,
+   "b": 9.3
+  },
+  {
+   "text": "now she was in.",
+   "a": 9.4,
+   "b": 10.2
+  },
+  {
+   "text": "3\u2026",
+   "a": 10.3,
+   "b": 10.8
+  },
+  {
+   "text": "2\u2026",
+   "a": 10.9,
+   "b": 11.3
+  },
+  {
+   "text": "1\u2026",
+   "a": 11.4,
+   "b": 11.9
+  },
+  {
+   "text": "then she asked me",
+   "a": 14.8,
+   "b": 15.9
+  },
+  {
+   "text": "to describe the view.",
+   "a": 16.0,
+   "b": 17.1
+  },
+  {
+   "text": "and for once\u2026",
+   "a": 18.6,
+   "b": 19.7
+  },
+  {
+   "text": "I had no words.",
+   "a": 19.8,
+   "b": 21.4
+  }
+ ],
+ "tags": []
+}

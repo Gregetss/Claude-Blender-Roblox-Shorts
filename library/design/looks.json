@@ -1,0 +1,271 @@
+{
+ "_source": "ported from the v1.2 community library by tools/port_v12.py; do not edit by hand",
+ "data": {
+  "DAD": {
+   "skin": "#6fcf5a",
+   "shirt": "#2a7de1",
+   "pants": "#3b3f58",
+   "shoes": "#f4f4f2",
+   "sole": "#ff7a1a",
+   "hair": "#5fb84a",
+   "hairStyle": "antennae",
+   "accent": "#ffd23a",
+   "print": "ring",
+   "cheeks": "none",
+   "belt": "#2a2a3a",
+   "cuffs": "#ffd23a",
+   "kicks": "#ff7a1a",
+   "acc": {
+    "hat": [
+     "#3a3f58",
+     "#ffd23a"
+    ],
+    "bag": "#c87a3a",
+    "badge": "#ffd23a",
+    "wrist": "#5fe8ff"
+   }
+  },
+  "KID": {
+   "skin": "#9be36e",
+   "shirt": "#ff8a1f",
+   "pants": "#2f63c9",
+   "shoes": "#ffffff",
+   "sole": "#2fd0bd",
+   "hair": "#86d05c",
+   "hairStyle": "antennae",
+   "accent": "#ff4fa3",
+   "print": "star",
+   "cheeks": "blush",
+   "eyeScale": 1.38,
+   "belt": "#2a3a8a",
+   "cuffs": "#ffd23a",
+   "kicks": "#2fd0bd",
+   "acc": {
+    "goggles": [
+     "#2a3a8a",
+     "#5fe8ff"
+    ],
+    "jetpack": [
+     "#dfe4f0",
+     "#ff4fa3"
+    ],
+    "badge": "#ffd23a"
+   }
+  },
+  "KID_PJ": {
+   "skin": "#9be36e",
+   "shirt": "#5fb8ff",
+   "pants": "#3a5ad0",
+   "shoes": "#ffffff",
+   "sole": "#2fd0bd",
+   "hair": "#86d05c",
+   "hairStyle": "antennae",
+   "accent": "#ffd23a",
+   "print": "star",
+   "cheeks": "blush",
+   "eyeScale": 1.38,
+   "cuffs": "#ffffff",
+   "acc": {
+    "goggles": [
+     "#2a3a8a",
+     "#5fe8ff"
+    ]
+   }
+  },
+  "SELLER": {
+   "skin": "#b48cf0",
+   "shirt": "#d6283c",
+   "pants": "#2a2a3a",
+   "shoes": "#1a1a22",
+   "sole": "#ffd23a",
+   "hair": "#a07ae0",
+   "hairStyle": "antenna1",
+   "accent": "#7dffcf",
+   "print": "bow",
+   "cheeks": "none",
+   "cuffs": "#ffd23a",
+   "acc": {
+    "apron": "#2fd0bd",
+    "glasses": "#ffd23a",
+    "headset": "#2a2a3a"
+   }
+  },
+  "KID_A": {
+   "skin": "#f1c393",
+   "shirt": "#f5c400",
+   "pants": "#2f63c9",
+   "shoes": "#f4f4f2",
+   "sole": "#e8402a",
+   "hair": "#ff6a12",
+   "hairStyle": "shaggy",
+   "accent": "#ff5a1f",
+   "print": "bolt",
+   "cheeks": "freckles"
+  },
+  "KID_B": {
+   "skin": "#a7663c",
+   "shirt": "#ff4d94",
+   "pants": "#5a3fc8",
+   "shoes": "#ffffff",
+   "sole": "#2fb7a8",
+   "hair": "#2b1912",
+   "hairStyle": "puffs",
+   "accent": "#2fd0bd",
+   "print": "heart",
+   "cheeks": "blush"
+  },
+  "HUMAN_C": {
+   "skin": "#f1c393",
+   "shirt": "#7fe3b8",
+   "pants": "#2f63c9",
+   "shoes": "#f4f4f2",
+   "sole": "#e8402a",
+   "hair": "#2b1912",
+   "hairStyle": "shaggy",
+   "accent": "#ff5aa0",
+   "print": "heart",
+   "cheeks": "freckles"
+  },
+  "CROWD_1": {
+   "skin": "#f0a040",
+   "shirt": "#7fe3b8",
+   "pants": "#3b3f58",
+   "shoes": "#f4f4f2",
+   "sole": "#ff7a1a",
+   "hair": "#e09030",
+   "hairStyle": "antennae",
+   "accent": "#ff4fa3",
+   "print": "heart",
+   "cheeks": "none",
+   "belt": "#2a2a3a",
+   "cuffs": "#ffd23a",
+   "kicks": "#ff4fa3",
+   "acc": {
+    "helmet": "#bfefff"
+   },
+   "eyeScale": 1.1
+  },
+  "CROWD_2": {
+   "skin": "#5fd8ff",
+   "shirt": "#ffd23a",
+   "pants": "#2f63c9",
+   "shoes": "#ffffff",
+   "sole": "#2fd0bd",
+   "hair": "#4fc0e8",
+   "hairStyle": "antennae",
+   "accent": "#ff7a1a",
+   "print": "bolt",
+   "cheeks": "blush",
+   "eyeScale": 1.1,
+   "belt": "#2a2a3a",
+   "cuffs": "#ffd23a",
+   "kicks": "#5fe8ff",
+   "acc": {
+    "goggles": [
+     "#ff4fa3",
+     "#ffd23a"
+    ]
+   }
+  },
+  "CROWD_3": {
+   "skin": "#ff8ac8",
+   "shirt": "#2fd0bd",
+   "pants": "#2a2a3a",
+   "shoes": "#1a1a22",
+   "sole": "#ffd23a",
+   "hair": "#e870b0",
+   "hairStyle": "antennae",
+   "accent": "#ffd23a",
+   "print": "star",
+   "cheeks": "none",
+   "cuffs": "#ffd23a",
+   "acc": {
+    "badge": "#ffd23a"
+   },
+   "eyeScale": 1.1,
+   "belt": "#2a2a3a",
+   "kicks": "#ffd23a"
+  },
+  "CROWD_4": {
+   "skin": "#c8e04a",
+   "shirt": "#b04ae0",
+   "pants": "#3b3f58",
+   "shoes": "#f4f4f2",
+   "sole": "#ff7a1a",
+   "hair": "#a8c03a",
+   "hairStyle": "antennae",
+   "accent": "#7dffcf",
+   "print": "ring",
+   "cheeks": "none",
+   "belt": "#2a2a3a",
+   "cuffs": "#ffd23a",
+   "kicks": "#7dffcf",
+   "acc": {
+    "helmet": "#ffd0f0",
+    "badge": "#7dffcf"
+   },
+   "eyeScale": 1.1
+  },
+  "CROWD_5": {
+   "skin": "#ff9a6a",
+   "shirt": "#2a7de1",
+   "pants": "#2f63c9",
+   "shoes": "#ffffff",
+   "sole": "#2fd0bd",
+   "hair": "#e8805a",
+   "hairStyle": "antenna1",
+   "accent": "#ffd23a",
+   "print": "heart",
+   "cheeks": "blush",
+   "eyeScale": 1.1,
+   "belt": "#2a2a3a",
+   "cuffs": "#ffd23a",
+   "kicks": "#ff4fa3",
+   "acc": {
+    "goggles": [
+     "#2a2f48",
+     "#7dffcf"
+    ]
+   }
+  },
+  "CROWD_6": {
+   "skin": "#7fe3b8",
+   "shirt": "#ff5aa0",
+   "pants": "#2a2a3a",
+   "shoes": "#1a1a22",
+   "sole": "#ffd23a",
+   "hair": "#5fc898",
+   "hairStyle": "antennae",
+   "accent": "#5fd8ff",
+   "print": "bolt",
+   "cheeks": "none",
+   "cuffs": "#ffd23a",
+   "acc": {
+    "helmet": "#d0ffd8"
+   },
+   "eyeScale": 1.1,
+   "belt": "#2a2a3a",
+   "kicks": "#5fe8ff"
+  },
+  "CROWD_7": {
+   "skin": "#a08aff",
+   "shirt": "#ff8a1f",
+   "pants": "#3b3f58",
+   "shoes": "#f4f4f2",
+   "sole": "#ff7a1a",
+   "hair": "#8a70f0",
+   "hairStyle": "antennae",
+   "accent": "#7dffcf",
+   "print": "star",
+   "cheeks": "none",
+   "belt": "#2a2a3a",
+   "cuffs": "#ffd23a",
+   "kicks": "#ffd23a",
+   "acc": {
+    "badge": "#ff7a1a",
+    "wrist": "#ffd23a"
+   },
+   "eyeScale": 1.1
+  }
+ }
+}

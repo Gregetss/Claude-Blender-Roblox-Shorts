@@ -1,0 +1,303 @@
+{
+ "title": "Laugh Float \ud83c\udf88",
+ "fps": 30,
+ "duration": 19.8,
+ "frames": 594,
+ "last_word_end": null,
+ "shots": [
+  {
+   "id": "S01",
+   "t": 0.0,
+   "set": "lawn",
+   "word": "",
+   "note": "the hero laughs on the lawn and his feet leave the grass; a kid floats laughing behind him",
+   "end": 1.6,
+   "f0": 0,
+   "f1": 47
+  },
+  {
+   "id": "S02",
+   "t": 1.6,
+   "set": "lawn",
+   "word": "",
+   "note": "low angle: his shoes rise off the grass, his shadow shrinking under him",
+   "end": 2.6,
+   "f0": 48,
+   "f1": 77
+  },
+  {
+   "id": "S03",
+   "t": 2.6,
+   "set": "lawn",
+   "word": "",
+   "note": "close-up: the belly laugh, head back, legs dangling",
+   "end": 3.6,
+   "f0": 78,
+   "f1": 107
+  },
+  {
+   "id": "S04",
+   "t": 3.6,
+   "set": "lawn",
+   "word": "",
+   "note": "from the grass up: he drifts high over the roofs like a balloon, tumbling slowly",
+   "end": 5.2,
+   "f0": 108,
+   "f1": 155
+  },
+  {
+   "id": "S05",
+   "t": 5.2,
+   "set": "lawn",
+   "word": "",
+   "note": "close-up: his best friend sits on the lawn, arms crossed, not laughing",
+   "end": 6.6,
+   "f0": 156,
+   "f1": 197
+  },
+  {
+   "id": "S06",
+   "t": 6.6,
+   "set": "lawn",
+   "word": "",
+   "note": "she sits; above her the hero and another kid float laughing; she glances up",
+   "end": 8.0,
+   "f0": 198,
+   "f1": 239
+  },
+  {
+   "id": "S07",
+   "t": 8.0,
+   "set": "lawn",
+   "word": "",
+   "note": "he floats down and lands in front of her, rubbing his hands: a plan",
+   "end": 9.1,
+   "f0": 240,
+   "f1": 272
+  },
+  {
+   "id": "S08",
+   "t": 9.1,
+   "set": "lawn",
+   "word": "",
+   "note": "close-up: he pulls faces",
+   "end": 9.8,
+   "f0": 273,
+   "f1": 293
+  },
+  {
+   "id": "S09",
+   "t": 9.8,
+   "set": "lawn",
+   "word": "",
+   "note": "he tells a joke with big arms",
+   "end": 10.5,
+   "f0": 294,
+   "f1": 314
+  },
+  {
+   "id": "S10",
+   "t": 10.5,
+   "set": "lawn",
+   "word": "",
+   "note": "wide: he dances, side steps, arm pumps, a spin",
+   "end": 11.5,
+   "f0": 315,
+   "f1": 344
+  },
+  {
+   "id": "S11",
+   "t": 11.5,
+   "set": "lawn",
+   "word": "",
+   "note": "close-up: her flat face, a slow blink; behind her he freezes mid-move",
+   "end": 12.5,
+   "f0": 345,
+   "f1": 374
+  },
+  {
+   "id": "S12",
+   "t": 12.5,
+   "set": "lawn",
+   "word": "",
+   "note": "he bursts out laughing at himself and lifts off",
+   "end": 13.9,
+   "f0": 375,
+   "f1": 416
+  },
+  {
+   "id": "S13",
+   "t": 13.9,
+   "set": "lawn",
+   "word": "",
+   "note": "over her shoulder: he rises away, legs kicking; she jumps to her feet",
+   "end": 15.2,
+   "f0": 417,
+   "f1": 455
+  },
+  {
+   "id": "S14",
+   "t": 15.2,
+   "set": "lawn",
+   "word": "",
+   "note": "she leaps and catches his hand; they hang in the air together",
+   "end": 16.6,
+   "f0": 456,
+   "f1": 497
+  },
+  {
+   "id": "S15",
+   "t": 16.6,
+   "set": "lawn",
+   "word": "",
+   "note": "close-up: her face cracks into a laugh, and she starts to float",
+   "end": 17.6,
+   "f0": 498,
+   "f1": 527
+  },
+  {
+   "id": "S16",
+   "t": 17.6,
+   "set": "lawn",
+   "word": "",
+   "note": "wide: hand in hand, both laughing, floating up over the town",
+   "end": 19.8,
+   "f0": 528,
+   "f1": 593
+  }
+ ],
+ "words": [],
+ "chunks": [
+  {
+   "text": "in this world,",
+   "a": 0.0,
+   "b": 0.75
+  },
+  {
+   "text": "every time you laugh,",
+   "a": 0.75,
+   "b": 1.6
+  },
+  {
+   "text": "you float.",
+   "a": 1.6,
+   "b": 2.45
+  },
+  {
+   "text": "I laugh",
+   "a": 2.6,
+   "b": 3.0
+  },
+  {
+   "text": "a lot.",
+   "a": 3.0,
+   "b": 3.5
+  },
+  {
+   "text": "so I'm basically",
+   "a": 3.6,
+   "b": 4.3
+  },
+  {
+   "text": "a balloon.",
+   "a": 4.3,
+   "b": 5.05
+  },
+  {
+   "text": "my best friend",
+   "a": 5.2,
+   "b": 5.8
+  },
+  {
+   "text": "never laughs.",
+   "a": 5.8,
+   "b": 6.5
+  },
+  {
+   "text": "she's stuck",
+   "a": 6.6,
+   "b": 7.1
+  },
+  {
+   "text": "on the ground.",
+   "a": 7.1,
+   "b": 7.85
+  },
+  {
+   "text": "so I tried",
+   "a": 8.0,
+   "b": 8.5
+  },
+  {
+   "text": "everything.",
+   "a": 8.5,
+   "b": 9.05
+  },
+  {
+   "text": "faces.",
+   "a": 9.1,
+   "b": 9.65
+  },
+  {
+   "text": "jokes.",
+   "a": 9.8,
+   "b": 10.35
+  },
+  {
+   "text": "a dance.",
+   "a": 10.5,
+   "b": 11.25
+  },
+  {
+   "text": "nothing.",
+   "a": 11.5,
+   "b": 12.25
+  },
+  {
+   "text": "then I laughed",
+   "a": 12.5,
+   "b": 13.1
+  },
+  {
+   "text": "so hard\u2026",
+   "a": 13.1,
+   "b": 13.8
+  },
+  {
+   "text": "I started",
+   "a": 13.9,
+   "b": 14.3
+  },
+  {
+   "text": "floating away.",
+   "a": 14.3,
+   "b": 15.05
+  },
+  {
+   "text": "and she grabbed",
+   "a": 15.2,
+   "b": 15.8
+  },
+  {
+   "text": "my hand\u2026",
+   "a": 15.8,
+   "b": 16.45
+  },
+  {
+   "text": "and laughed.",
+   "a": 16.6,
+   "b": 17.4
+  },
+  {
+   "text": "now we",
+   "a": 17.6,
+   "b": 18.0
+  },
+  {
+   "text": "float together.",
+   "a": 18.0,
+   "b": 19.0
+  }
+ ],
+ "tags": []
+}

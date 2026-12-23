@@ -1,0 +1,543 @@
+{
+ "_source": "ported from the v1.2 community library by tools/port_v12.py; do not edit by hand",
+ "data": {
+  "blockyDay": {
+   "note": "blocky sunny day",
+   "hemi": [
+    "#c8dcff",
+    "#5a6a3a",
+    0.66
+   ],
+   "key": [
+    "#fff0d2",
+    4.1,
+    [
+     -0.6,
+     0.7,
+     0.4
+    ]
+   ],
+   "rim": [
+    "#ffffff",
+    0,
+    [
+     0,
+     1,
+     -1
+    ]
+   ],
+   "fill": [
+    "#b8c8ff",
+    0.22,
+    [
+     0.7,
+     0.3,
+     -0.4
+    ]
+   ],
+   "prac": [
+    "#ffd8a0",
+    0,
+    "#fff0d0"
+   ],
+   "fog": [
+    "#b9d2f0",
+    0.003
+   ],
+   "sky": {
+    "top": "#2a5fd6",
+    "mid": "#3f7ae6",
+    "bottom": "#8fb6ea",
+    "cloudColor": "#a9b9d4",
+    "cloudLit": "#ffffff",
+    "clouds": 0.7,
+    "stars": 0,
+    "rays": 0,
+    "horizon": 0.1,
+    "brush": 0.03,
+    "sun": {
+     "dir": [
+      -0.5,
+      0.55,
+      -0.6
+     ],
+     "color": "#fff4d0",
+     "size": 5
+    },
+    "sunOn": 0.6,
+    "moon": {
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "color": "#ffffff",
+     "size": 1
+    },
+    "moonOn": 0
+   },
+   "toon": {
+    "shadowTint": [
+     1,
+     1,
+     1
+    ],
+    "hiTint": [
+     1,
+     1,
+     1
+    ],
+    "rimColor": "#ffffff"
+   },
+   "grade": {
+    "exposure": 0.22,
+    "contrast": 1.2,
+    "saturation": 0.9,
+    "shadowTint": "#3a4a9a",
+    "highlightTint": "#fff4dc",
+    "gain": "#ffffff"
+   },
+   "bloomTint": "#fff6e8",
+   "ink": "#000000",
+   "camFill": [
+    "#ffffff",
+    0.12
+   ],
+   "cast": {
+    "rim": [
+     "#ffffff",
+     0
+    ],
+    "fill": [
+     "#ffffff",
+     0
+    ]
+   }
+  },
+  "SPACE_SKY": {
+   "top": "#1c1458",
+   "mid": "#33248c",
+   "bottom": "#6a48b8",
+   "cloudColor": "#a9b9d4",
+   "cloudLit": "#ffffff",
+   "clouds": 0,
+   "stars": 1,
+   "rays": 0,
+   "horizon": 0.05,
+   "brush": 0.03,
+   "sun": {
+    "dir": [
+     -0.5,
+     0.55,
+     -0.6
+    ],
+    "color": "#fff4d0",
+    "size": 5
+   },
+   "sunOn": 0,
+   "moon": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "color": "#ffffff",
+    "size": 1
+   },
+   "moonOn": 0
+  },
+  "GOLD_SKY": {
+   "top": "#2a1650",
+   "mid": "#7a3a8a",
+   "bottom": "#ffb070",
+   "cloudColor": "#a9b9d4",
+   "cloudLit": "#ffffff",
+   "clouds": 0,
+   "stars": 1,
+   "rays": 0,
+   "horizon": 0.05,
+   "brush": 0.03,
+   "sun": {
+    "dir": [
+     -0.5,
+     0.55,
+     -0.6
+    ],
+    "color": "#fff4d0",
+    "size": 5
+   },
+   "sunOn": 0,
+   "moon": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "color": "#ffffff",
+    "size": 1
+   },
+   "moonOn": 0
+  },
+  "STORE": {
+   "hemi": [
+    "#e8e0ff",
+    "#6a4a8a",
+    0.85
+   ],
+   "key": [
+    "#fff4e0",
+    3.4,
+    55
+   ],
+   "fill": [
+    "#9fe0ff",
+    0.7
+   ],
+   "rim": [
+    "#8ff0ff",
+    5
+   ],
+   "exposure": 0.2,
+   "vignette": [
+    0.22,
+    "#120a24"
+   ],
+   "bloom": [
+    0.8,
+    0.5,
+    40
+   ],
+   "fog": [
+    "#3a2a7a",
+    0.03
+   ],
+   "envExtra": [
+    {
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "color": "#fff0d8",
+     "power": 2.2,
+     "size": 0.4
+    },
+    {
+     "dir": [
+      0,
+      0.3,
+      -1
+     ],
+     "color": "#a080ff",
+     "power": 1.5,
+     "size": 0.5
+    },
+    {
+     "dir": [
+      -1,
+      0.12,
+      -0.2
+     ],
+     "color": "#ff5aa0",
+     "power": 3,
+     "size": 0.18
+    },
+    {
+     "dir": [
+      1,
+      0.12,
+      -0.3
+     ],
+     "color": "#5fd8ff",
+     "power": 3,
+     "size": 0.18
+    },
+    {
+     "dir": [
+      0.2,
+      0.15,
+      1
+     ],
+     "color": "#ffd23a",
+     "power": 2.5,
+     "size": 0.16
+    },
+    {
+     "dir": [
+      -0.6,
+      0.1,
+      0.8
+     ],
+     "color": "#7dffcf",
+     "power": 2.5,
+     "size": 0.15
+    }
+   ]
+  },
+  "WHISPER": {
+   "hemi": [
+    "#8a78c0",
+    "#24142e",
+    0.4
+   ],
+   "key": [
+    "#ffc070",
+    3.2,
+    32
+   ],
+   "fill": [
+    "#5a60c8",
+    0.3
+   ],
+   "rim": [
+    "#ff6ad0",
+    5.5
+   ],
+   "exposure": 0.16,
+   "sat": 1.05,
+   "vignette": [
+    0.5,
+    "#0c0614"
+   ],
+   "bloom": [
+    0.7,
+    0.55,
+    44
+   ],
+   "camFill": 0.08,
+   "fog": [
+    "#1a0a2a",
+    0.05
+   ],
+   "env": 0.4
+  },
+  "HOME": {
+   "hemi": [
+    "#6a7ae8",
+    "#241a3a",
+    0.68
+   ],
+   "key": [
+    "#a8b8ff",
+    2.3,
+    40
+   ],
+   "fill": [
+    "#ffb060",
+    0.75
+   ],
+   "rim": [
+    "#7fd0ff",
+    4.5
+   ],
+   "exposure": 0.56,
+   "vignette": [
+    0.3,
+    "#06081a"
+   ],
+   "bloom": [
+    0.68,
+    0.55,
+    42
+   ],
+   "camFill": 0.18,
+   "fog": [
+    "#0c1030",
+    0.04
+   ],
+   "envExtra": [
+    {
+     "dir": [
+      0.25,
+      0.5,
+      -0.83
+     ],
+     "color": "#8fb0ff",
+     "power": 2.5,
+     "size": 0.3
+    },
+    {
+     "dir": [
+      1,
+      0.3,
+      0.3
+     ],
+     "color": "#ffb050",
+     "power": 1.5,
+     "size": 0.25
+    }
+   ]
+  },
+  "EARTH_NIGHT": {
+   "hemi": [
+    "#5a6ad8",
+    "#1a2a1a",
+    0.6
+   ],
+   "key": [
+    "#b8c8ff",
+    1.8,
+    40
+   ],
+   "fill": [
+    "#ffd890",
+    0.3
+   ],
+   "rim": [
+    "#a8d8ff",
+    4
+   ],
+   "exposure": 0.4,
+   "vignette": [
+    0.3,
+    "#06081a"
+   ],
+   "camFill": 0.25
+  },
+  "GOLD_STORE": {
+   "hemi": [
+    "#ffd8b0",
+    "#5a3a4a",
+    0.8
+   ],
+   "key": [
+    "#ffc870",
+    3.8,
+    30
+   ],
+   "fill": [
+    "#c890ff",
+    0.5
+   ],
+   "rim": [
+    "#ffd890",
+    5.2
+   ],
+   "exposure": 0.32,
+   "sat": 1.05,
+   "hi": "#ffd8a0",
+   "vignette": [
+    0.24,
+    "#1a0a10"
+   ],
+   "sky": {
+    "top": "#2a1650",
+    "mid": "#7a3a8a",
+    "bottom": "#ffb070",
+    "cloudColor": "#a9b9d4",
+    "cloudLit": "#ffffff",
+    "clouds": 0,
+    "stars": 1,
+    "rays": 0,
+    "horizon": 0.05,
+    "brush": 0.03,
+    "sun": {
+     "dir": [
+      -0.5,
+      0.55,
+      -0.6
+     ],
+     "color": "#fff4d0",
+     "size": 5
+    },
+    "sunOn": 0,
+    "moon": {
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "color": "#ffffff",
+     "size": 1
+    },
+    "moonOn": 0
+   }
+  },
+  "GOLD_HOME": {
+   "hemi": [
+    "#a080d0",
+    "#2a1424",
+    0.55
+   ],
+   "key": [
+    "#ffb860",
+    2.6,
+    35
+   ],
+   "fill": [
+    "#7a80ff",
+    0.4
+   ],
+   "rim": [
+    "#ffd890",
+    5
+   ],
+   "exposure": 0.48,
+   "sat": 1.05,
+   "hi": "#ffd8a0",
+   "vignette": [
+    0.28,
+    "#140810"
+   ],
+   "bloom": [
+    0.66,
+    0.6,
+    46
+   ]
+  },
+  "GOLD_SPACE": {
+   "hemi": [
+    "#c8a0ff",
+    "#3a2040",
+    0.55
+   ],
+   "key": [
+    "#ffd890",
+    3.6,
+    25
+   ],
+   "fill": [
+    "#ff9ad0",
+    0.4
+   ],
+   "rim": [
+    "#ffb060",
+    5
+   ],
+   "exposure": 0.4,
+   "hi": "#ffd8a0",
+   "sky": {
+    "top": "#2a1650",
+    "mid": "#7a3a8a",
+    "bottom": "#ffb070",
+    "cloudColor": "#a9b9d4",
+    "cloudLit": "#ffffff",
+    "clouds": 0,
+    "stars": 1,
+    "rays": 0,
+    "horizon": 0.05,
+    "brush": 0.03,
+    "sun": {
+     "dir": [
+      -0.5,
+      0.55,
+      -0.6
+     ],
+     "color": "#fff4d0",
+     "size": 5
+    },
+    "sunOn": 0,
+    "moon": {
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "color": "#ffffff",
+     "size": 1
+    },
+    "moonOn": 0
+   }
+  }
+ }
+}

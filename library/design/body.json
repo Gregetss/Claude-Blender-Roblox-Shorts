@@ -1,0 +1,48 @@
+{
+ "_source": "ported from the v1.2 community library by tools/port_v12.py; do not edit by hand",
+ "data": {
+  "U": 0.27,
+  "SPEC": {
+   "torso": {
+    "w": 2,
+    "h": 2,
+    "d": 1
+   },
+   "arm": {
+    "w": 0.92,
+    "h": 2,
+    "d": 0.92,
+    "up": 0.5
+   },
+   "leg": {
+    "w": 1,
+    "h": 2,
+    "d": 1
+   },
+   "shoe": {
+    "w": 1.06,
+    "h": 0.42,
+    "d": 1.08
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.12,
+    "d": 1,
+    "r": 0.17,
+    "gap": 0.06
+   },
+   "sleeve": 0.8,
+   "shoulderX": 1.46,
+   "hipX": 0.5
+  },
+  "SCALE": {
+   "dad": 1.2,
+   "kid": 1,
+   "seller": 0.7,
+   "human": 1,
+   "crowd": 1.05
+  },
+  "SINK": 0.003,
+  "GRASS_SINK": 0.012
+ }
+}
